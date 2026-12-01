@@ -1,0 +1,319 @@
+[
+  {
+    "held_out": "%100.xlsx",
+    "model": "linear",
+    "features": "thermal",
+    "params": {},
+    "inner_mae_c": 7.219735406856227
+  },
+  {
+    "held_out": "%100.xlsx",
+    "model": "elasticnet",
+    "features": "extended",
+    "params": {
+      "alpha": 0.8,
+      "l1_ratio": 0.75
+    },
+    "inner_mae_c": 3.6089741971576976
+  },
+  {
+    "held_out": "%100.xlsx",
+    "model": "svr",
+    "features": "history",
+    "params": {
+      "C": 40,
+      "gamma": 0.015,
+      "epsilon": 0.5
+    },
+    "inner_mae_c": 4.354041572598033
+  },
+  {
+    "held_out": "%100.xlsx",
+    "model": "random_forest",
+    "features": "extended",
+    "params": {
+      "max_depth": 12,
+      "min_samples_leaf": 5,
+      "max_features": 0.7
+    },
+    "inner_mae_c": 2.6425946946443633
+  },
+  {
+    "held_out": "%100.xlsx",
+    "model": "mlp",
+    "features": "thermal",
+    "params": {
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "alpha": 0.08,
+      "activation": "tanh"
+    },
+    "inner_mae_c": 3.5306997910475193
+  },
+  {
+    "held_out": "%70.xlsx",
+    "model": "linear",
+    "features": "thermal",
+    "params": {},
+    "inner_mae_c": 3.5167799968788644
+  },
+  {
+    "held_out": "%70.xlsx",
+    "model": "elasticnet",
+    "features": "thermal",
+    "params": {
+      "alpha": 0.025,
+      "l1_ratio": 0.75
+    },
+    "inner_mae_c": 3.1609643483406993
+  },
+  {
+    "held_out": "%70.xlsx",
+    "model": "svr",
+    "features": "history",
+    "params": {
+      "C": 40,
+      "gamma": 0.015,
+      "epsilon": 0.5
+    },
+    "inner_mae_c": 2.452436655348276
+  },
+  {
+    "held_out": "%70.xlsx",
+    "model": "random_forest",
+    "features": "extended",
+    "params": {
+      "max_depth": 7,
+      "min_samples_leaf": 10,
+      "max_features": 0.8
+    },
+    "inner_mae_c": 4.042453590708028
+  },
+  {
+    "held_out": "%70.xlsx",
+    "model": "mlp",
+    "features": "extended",
+    "params": {
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "alpha": 0.08,
+      "activation": "tanh"
+    },
+    "inner_mae_c": 2.912231135937197
+  },
+  {
+    "held_out": "veri2.xlsx",
+    "model": "linear",
+    "features": "thermal",
+    "params": {},
+    "inner_mae_c": 4.977210449740107
+  },
+  {
+    "held_out": "veri2.xlsx",
+    "model": "elasticnet",
+    "features": "extended",
+    "params": {
+      "alpha": 0.025,
+      "l1_ratio": 0.15
+    },
+    "inner_mae_c": 2.2073713899974785
+  },
+  {
+    "held_out": "veri2.xlsx",
+    "model": "svr",
+    "features": "thermal",
+    "params": {
+      "C": 40,
+      "gamma": 0.015,
+      "epsilon": 0.5
+    },
+    "inner_mae_c": 2.528651813343504
+  },
+  {
+    "held_out": "veri2.xlsx",
+    "model": "random_forest",
+    "features": "extended",
+    "params": {
+      "max_depth": 12,
+      "min_samples_leaf": 5,
+      "max_features": 0.7
+    },
+    "inner_mae_c": 2.7333335654023743
+  },
+  {
+    "held_out": "veri2.xlsx",
+    "model": "mlp",
+    "features": "thermal",
+    "params": {
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "alpha": 0.08,
+      "activation": "tanh"
+    },
+    "inner_mae_c": 1.8497762466463945
+  },
+  {
+    "held_out": "%30.xlsx",
+    "model": "linear",
+    "features": "thermal",
+    "params": {},
+    "inner_mae_c": 4.371515588205124
+  },
+  {
+    "held_out": "%30.xlsx",
+    "model": "elasticnet",
+    "features": "extended",
+    "params": {
+      "alpha": 0.2,
+      "l1_ratio": 0.75
+    },
+    "inner_mae_c": 3.7830772724999657
+  },
+  {
+    "held_out": "%30.xlsx",
+    "model": "svr",
+    "features": "thermal",
+    "params": {
+      "C": 40,
+      "gamma": 0.015,
+      "epsilon": 0.5
+    },
+    "inner_mae_c": 3.941312000530653
+  },
+  {
+    "held_out": "%30.xlsx",
+    "model": "random_forest",
+    "features": "extended",
+    "params": {
+      "max_depth": 10,
+      "min_samples_leaf": 16,
+      "max_features": 1.0
+    },
+    "inner_mae_c": 3.4078003647355297
+  },
+  {
+    "held_out": "%30.xlsx",
+    "model": "mlp",
+    "features": "thermal",
+    "params": {
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "alpha": 0.08,
+      "activation": "tanh"
+    },
+    "inner_mae_c": 3.488661937567038
+  },
+  {
+    "held_out": "%50.xlsx",
+    "model": "linear",
+    "features": "thermal",
+    "params": {},
+    "inner_mae_c": 3.954687892072973
+  },
+  {
+    "held_out": "%50.xlsx",
+    "model": "elasticnet",
+    "features": "extended",
+    "params": {
+      "alpha": 0.2,
+      "l1_ratio": 0.75
+    },
+    "inner_mae_c": 3.5422791758739045
+  },
+  {
+    "held_out": "%50.xlsx",
+    "model": "svr",
+    "features": "thermal",
+    "params": {
+      "C": 40,
+      "gamma": 0.015,
+      "epsilon": 0.5
+    },
+    "inner_mae_c": 4.403126050491416
+  },
+  {
+    "held_out": "%50.xlsx",
+    "model": "random_forest",
+    "features": "history",
+    "params": {
+      "max_depth": 10,
+      "min_samples_leaf": 16,
+      "max_features": 1.0
+    },
+    "inner_mae_c": 3.342010066863298
+  },
+  {
+    "held_out": "%50.xlsx",
+    "model": "mlp",
+    "features": "thermal",
+    "params": {
+      "hidden_layer_sizes": [
+        24
+      ],
+      "alpha": 0.005,
+      "activation": "tanh"
+    },
+    "inner_mae_c": 4.372830008163333
+  },
+  {
+    "held_out": null,
+    "model": "linear",
+    "features": "thermal",
+    "params": {},
+    "inner_mae_c": 3.7622311928371213
+  },
+  {
+    "held_out": null,
+    "model": "elasticnet",
+    "features": "extended",
+    "params": {
+      "alpha": 0.2,
+      "l1_ratio": 0.75
+    },
+    "inner_mae_c": 3.0709232452425117
+  },
+  {
+    "held_out": null,
+    "model": "svr",
+    "features": "thermal",
+    "params": {
+      "C": 40,
+      "gamma": 0.015,
+      "epsilon": 0.5
+    },
+    "inner_mae_c": 2.8195455177223203
+  },
+  {
+    "held_out": null,
+    "model": "random_forest",
+    "features": "history",
+    "params": {
+      "max_depth": 7,
+      "min_samples_leaf": 10,
+      "max_features": 0.8
+    },
+    "inner_mae_c": 2.9761830602881867
+  },
+  {
+    "held_out": null,
+    "model": "mlp",
+    "features": "thermal",
+    "params": {
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "alpha": 0.08,
+      "activation": "tanh"
+    },
+    "inner_mae_c": 3.161364068403095
+  }
+]

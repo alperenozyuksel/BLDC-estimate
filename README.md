@@ -31,3 +31,45 @@ Her turda bir deneyin tamamı test için ayrıldı, kalan dört deneyle model e�
 `veri2.xlsx` için eğitim komutu sayı biçiminde saklanan akım değerlerini 1.000'e böler ve zamanı `timestamp` sütunundan alır. Excel'in tarih olarak sakladığı 18 NTC hücresi geçersiz sıcaklık ölçümü olarak işlenir.
 
 ![Beş deneyde NTC ölçümü, LSTM tahmini ve termal model tahmini](docs/validation.png)
+
+## Diğer modelleri karşılaştırma
+
+Yukarıdaki LSTM eğitiminden sonra aşağıdaki komut Linear Regression, ElasticNet,
+SVR, Random Forest ve MLP modellerini eğitir ve aynı test dosyalarında karşılaştırır.
+
+```bash
+.venv/bin/python compare.py train data/%100.xlsx data/%70.xlsx data/veri2.xlsx \
+  data/%30.xlsx data/%50.xlsx --mixed-current veri2.xlsx \
+  --reference-predictions results/validation_predictions.csv --output results/comparison
+```
+
+Modeller her saniye PWM, RPM ve akımdan türetilen girdileri kullanır. Aday
+girdiler akımın karesine bağlı termal birikimleri, farklı sürelerdeki üstel
+ortalamaları ve geçmiş ölçümleri içerir. Her test dosyası tümüyle ayrılır.
+Özellik grubu ve model ayarları, yalnızca kalan dosyalarda yapılan iç doğrulamayla
+seçilir. Ölçekleme her eğitim bölümünde ayrı öğrenilir. SVR eğitiminde hesaplama
+süresini sınırlamak için deney başına en fazla 550 zaman noktası kullanılır.
+Bütün modeller testte aynı saniyelerde puanlanır.
+
+`summary.csv` deneylere eşit ağırlık veren ortalamaları, `metrics.csv` deney
+bazındaki hataları, `selected_parameters.json` seçilen ayarları içerir.
+`comparison.png` model karşılaştırmasını, `predictions.pdf` sıcaklık eğrilerini
+gösterir. 60 °C ve üzeri hata yalnızca bu sıcaklığa ulaşan deneylerde hesaplanır.
+
+Random Forest genel sıralamada **3,31 °C MAE** ve **3,91 °C RMSE** ile ilk
+sırada. 60 °C ve üzerindeki ölçümlerde en düşük MAE **4,95 °C** ile termal
+modelde.
+
+[Sonuç özeti](docs/comparison/summary.csv) ·
+[Deney bazında hatalar](docs/comparison/metrics.csv) ·
+[Karşılaştırma grafiği](docs/comparison/comparison.png) ·
+[Sıcaklık eğrileri](docs/comparison/predictions.pdf) ·
+[Seçilen ayarlar](docs/comparison/selected_parameters.json)
+
+Beş dosyayla yeniden eğitilen modelleri kullanarak yeni bir kayıt üzerinde tahmin
+almak için proje tarafından üretilen `models.joblib` dosyasını kullanın.
+
+```bash
+.venv/bin/python compare.py predict yeni_kayit.csv --model elasticnet \
+  --models results/comparison/models.joblib --output tahmin.csv
+```
